@@ -1595,7 +1595,7 @@ loadout.item.missile = КРЫЛАТАЯ РАКЕТА
 loadout.item.cure = ЛЕКАРСТВО
 loadout.item.nuke = ЯДЕРНЫЙ УДАР
 loadout.item.demolition = НАПРАВЛЕННЫЙ СНОС
-loadout.item.seek_destroy = ПОИСК И УНИЧТОЖИТЬ
+loadout.item.seek_destroy = ПОИСК И УНИЧТОЖЕНИЕ
 
 # loadout item row one-line descriptions (loadout_desc)
 loadout.desc.bomber = летящий бомбардировщик, сносящий здания
